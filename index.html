@@ -24,13 +24,12 @@
 
   /* ─── Hero band: full-bleed solid green (AA shade, white text) ─── */
   .hub-band { background: var(--green-soft); color: var(--green-ink); }
-  .hub-band .page-head { border-bottom: none; padding-top: 56px; padding-bottom: 60px; }
-  .hub-band .app-title, .hub-band .edu-lead { color: var(--green-ink); }
+  .hub-band .page-head { border-bottom: none; padding-top: 44px; padding-bottom: 48px; }
+  .hub-band .edu-lead { color: var(--green-ink); font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.45; }
   .hub-head {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
     gap: 48px; align-items: center;
   }
-  .hub-head .app-title { margin-bottom: 16px; }
   .hero-panel { display: flex; align-items: center; justify-content: center; }
   .hero-pixels {
     width: 100%; max-width: 300px; height: auto; display: block;
@@ -106,6 +105,7 @@
       <img class="edu-logo" src="edulab-mark-ink.png" alt="edulab" />
       <span class="wordmark">edulab</span>
     </a>
+    <h1 class="edu-app-title">Co robi komputer?</h1>
     <button class="theme-toggle" id="themeToggle" aria-label="Przełącz motyw">
       <span class="th-mark"></span>
       <span class="lbl-jasny">Jasny</span>
@@ -118,7 +118,6 @@
 <header class="hub-band">
 <div class="page-head hub-head">
   <div class="hub-text">
-    <h1 class="app-title">Co robi komputer?</h1>
     <p class="edu-lead">Pięć interaktywnych artykułów o tym, co dzieje się między naciśnięciem klawisza a pikselem na ekranie.</p>
   </div>
   <div class="hero-panel">

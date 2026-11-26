@@ -91,7 +91,15 @@ button { font-family: inherit; }
   padding: 8px var(--pad-x);
   display: flex; align-items: center; gap: 12px;
 }
-.masthead .brand { display: flex; align-items: center; gap: 2px; margin-right: auto; border-radius: var(--r-sm); }
+.masthead .brand { display: flex; align-items: center; gap: 2px; border-radius: var(--r-sm); flex-shrink: 0; }
+.masthead .theme-toggle { margin-left: auto; flex-shrink: 0; }
+/* App title next to the wordmark */
+.edu-app-title {
+  margin: 0 0 0 14px; padding-left: 14px; border-left: 1px solid var(--line-2, #d9d3c7);
+  font-family: var(--font-display); font-weight: 600; font-size: 19px; letter-spacing: -.01em; line-height: 1.2;
+  color: var(--ink-2, #4a4540); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto;
+}
+@media (max-width: 640px) { .edu-app-title { font-size: 15px; margin-left: 10px; padding-left: 10px; } }
 .masthead .edu-logo { width: 64px; height: 64px; display: block; margin-right: -6px; filter: var(--logo-filter); }
 .masthead .brand .wordmark {
   font-family: var(--font-display); font-weight: 700;
